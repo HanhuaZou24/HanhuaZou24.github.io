@@ -346,6 +346,9 @@ img, svg { max-width: 100%; display: block; }
 
 @media (max-width: 760px) {
   body { font-size: 16px; }
+  /* the hero headline is the largest text on the page; without this it
+     overflows on a 430 px viewport and the em dash is clipped */
+  h1 { font-size: clamp(1.75rem, 7.2vw, 2.5rem); }
   .burger { display: grid; }
   .nav {
     position: absolute; inset: 66px 0 auto; flex-direction: column; gap: 0;
